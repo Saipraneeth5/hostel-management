@@ -45,5 +45,14 @@ Built with Spring Boot (backend) and React (frontend), deployed on Render.
 | Username | Password | Role |
 |---|---|---|
 | admin | admin123 | Admin |
+
+
+## Setup
+
+Clone both repositories and follow their individual READMEs:
+```bash
+git clone https://github.com/Saipraneeth5/hostel-management-backend.git
+git clone https://github.com/Saipraneeth5/hostel-management-frontend.git
+```
 | warden | warden123 | Warden |
 | student1 | (set during registration) | Student |
